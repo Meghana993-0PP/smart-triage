@@ -1,0 +1,218 @@
+.clinical-page {
+
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.clinical-form-card {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+  padding: 40px;
+}
+
+.form-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.form-header h1 {
+  margin-bottom: 6px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.form-header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.form-section {
+  margin-bottom: 35px;
+}
+
+.form-section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #4b5563;
+}
+
+.form-group input,
+.form-group select {
+  width: 92%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.selection-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.selection-btn {
+  padding: 8px 12px;
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.selection-btn:hover {
+  background: #eef2f7;
+}
+
+.selection-btn.active {
+  background: #1f2937;
+  color: white;
+  border-color: #1f2937;
+}
+
+.clinical-submit {
+  width: 100%;
+  padding: 14px;
+  background: #111827;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+.clinical-submit:hover {
+  background: #000000;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .form-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.upload-box {
+  border: 2px dashed #1890ff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f0f5ff, #ffffff);
+  transition: all 0.3s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.upload-box:hover {
+  border-color: #096dd9;
+  background: #e6f4ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(24, 144, 255, 0.15);
+}
+
+.upload-box input[type="file"] {
+  display: block;
+  margin: 0 auto 12px auto;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.upload-box p {
+  font-size: 14px;
+  color: #555;
+  margin: 6px 0;
+}
+
+.uploading {
+  margin-top: 10px;
+  color: #faad14;
+  font-weight: 600;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.ehr-preview {
+  margin-top: 20px;
+  background: #fafafa;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.ehr-preview h4 {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.ehr-preview textarea {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  border: 1px solid #d9d9d9;
+  padding: 12px;
+  font-size: 13px;
+  resize: none;
+  background: #ffffff;
+  font-family: monospace;
+  line-height: 1.4;
+  transition: border 0.3s ease;
+}
+
+.ehr-preview textarea:focus {
+  outline: none;
+  border-color: #1890ff;
+}
+
+.upload-box::before {
+  content: "📄";
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  .upload-box {
+    padding: 20px 15px;
+  }
+
+  .ehr-preview textarea {
+    height: 140px;
+  }
+}
