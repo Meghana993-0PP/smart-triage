@@ -76,7 +76,7 @@ The main objective of this project is to develop a smart healthcare assistant th
 
 ## 👥 Team Members
 
-1. Meghana
+1. P.Meghana
 2. R.Divya Teja
 3. A.Chandana
 4. R.Meghana
